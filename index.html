@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>娃哈哈AD钙奶30周年 | 酸甜创意补给站</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="h5" aria-label="娃哈哈AD钙奶30周年H5小游戏">
+    <button class="bgm-toggle" id="bgmToggle" type="button" data-action="toggle-sound" aria-label="关闭背景音乐">♪</button>
+
+    <section class="screen screen-loading active" data-screen="loading" aria-label="加载页面">
+      <div class="loading-scene">
+        <div class="loading-logo">
+          <img src="assets/fast/wahaha-logo.webp" alt="娃哈哈logo" loading="eager" decoding="async">
+        </div>
+        <p class="eyebrow">AD钙奶30周年</p>
+        <h1>甜蜜正在靠近</h1>
+        <div class="loading-bottle-wrap" aria-hidden="true">
+          <img src="assets/fast/ad-original-new.webp" alt="" loading="eager" decoding="async">
+          <span class="loading-bubble bubble-a">A</span>
+          <span class="loading-bubble bubble-d">D</span>
+          <span class="loading-bubble bubble-ca">钙</span>
+        </div>
+        <div class="loading-meter" aria-label="加载进度">
+          <i id="loadingFill"></i>
+        </div>
+        <p class="loading-text"><span id="loadingPercent">0%</span> 酸甜补给装填中</p>
+      </div>
+    </section>
+
+    <section class="screen screen-home" data-screen="home">
+      <header class="topbar">
+        <span class="brand-chip">娃哈哈 AD钙奶</span>
+        <span class="anniv">30th</span>
+      </header>
+
+      <div class="hero-copy">
+        <p class="eyebrow">1996-2026</p>
+        <h1>酸甜创意补给站</h1>
+        <p>从童年小白瓶到年轻人的快乐暗号，一起把AD钙奶30周年变成新的品牌IP现场。</p>
+      </div>
+
+      <div class="bottle-stage" aria-hidden="true">
+        <img class="bottle bottle-main" src="assets/fast/ad-original-new.webp" alt="" loading="eager" decoding="async">
+        <img class="bottle bottle-left" src="assets/fast/ad-strawberry-new.webp" alt="" loading="eager" decoding="async">
+        <img class="bottle bottle-right" src="assets/fast/ad-peach-new.webp" alt="" loading="eager" decoding="async">
+        <span class="burst burst-a">A</span>
+        <span class="burst burst-d">D</span>
+        <span class="burst burst-ca">钙</span>
+      </div>
+
+      <div class="home-actions">
+        <button class="primary" type="button" data-action="start-story">开启创意任务</button>
+        <p>不管几岁 快乐万岁</p>
+      </div>
+    </section>
+
+    <section class="screen screen-story screen-comic" data-screen="story">
+      <header class="topbar">
+        <button class="icon-btn" type="button" data-action="back-home" aria-label="返回开场"></button>
+        <span class="brand-chip">漫画剧情</span>
+        <span class="page-dot">01</span>
+      </header>
+
+      <div class="comic-title">
+        <p class="eyebrow">小梨的快乐失踪案</p>
+        <h2>毕业合照前，笑容突然离线</h2>
+        <p class="story-lead">帮小梨找回童心电量，赶上那张不想错过的合照。</p>
+      </div>
+
+      <p class="comic-scroll-tip">向下滑动看完整漫画</p>
+
+      <div class="comic-strip image-comic full-comic" aria-label="漫画故事分镜">
+        <article class="comic-panel image-panel panel-low">
+          <span class="panel-no">1</span>
+          <img src="assets/fast/comic-01-sleep.webp" alt="小梨趴在宿舍床上，手机放在旁边" loading="lazy" decoding="async">
+          <span class="comic-fx fx-dream">呼...</span>
+          <span class="comic-fx fx-phone"></span>
+          <p class="speech">明天毕业合照<br>我笑不出来了</p>
+        </article>
+        <article class="comic-panel image-panel panel-message">
+          <span class="panel-no">2</span>
+          <img src="assets/fast/comic-02-message.webp" alt="小梨趴在桌前看手机消息" loading="lazy" decoding="async">
+          <span class="comic-fx fx-msg fx-msg-a"></span>
+          <span class="comic-fx fx-msg fx-msg-b"></span>
+          <span class="comic-fx fx-msg fx-msg-c"></span>
+          <p class="speech">消息一条接一条<br>快乐开始掉线</p>
+        </article>
+        <article class="comic-panel image-panel panel-pressure">
+          <span class="panel-no">3</span>
+          <img src="assets/fast/comic-03-pressure.webp" alt="ddl、早八、群消息压力块堵住快乐" loading="lazy" decoding="async">
+          <span class="comic-fx fx-stress fx-stress-a">ddl</span>
+          <span class="comic-fx fx-stress fx-stress-b">早八</span>
+          <span class="comic-fx fx-stress fx-stress-c">群消息</span>
+          <p class="speech">ddl、早八、群消息<br>把快乐堵住了！</p>
+        </article>
+        <article class="comic-panel image-panel panel-bottle">
+          <span class="panel-no">4</span>
+          <img src="assets/fast/comic-04-supply.webp" alt="AD钙奶从红光中降落，给小梨酸甜补给" loading="lazy" decoding="async">
+          <span class="comic-fx fx-light"></span>
+          <span class="comic-fx fx-spark fx-spark-a"></span>
+          <span class="comic-fx fx-spark fx-spark-b"></span>
+          <span class="comic-fx fx-spark fx-spark-c"></span>
+          <p class="speech">酸甜补给到达<br>童心开机！</p>
+        </article>
+      </div>
+
+      <button class="primary" type="button" data-action="comic-next">帮小梨选一瓶补给</button>
+    </section>
+
+    <section class="screen screen-select" data-screen="select">
+      <header class="topbar">
+        <button class="icon-btn" type="button" data-action="back-story" aria-label="返回漫画剧情"></button>
+        <span class="brand-chip">选择补给</span>
+        <span class="page-dot">02</span>
+      </header>
+
+      <div class="select-panel">
+        <p class="eyebrow">品牌创意路线选择</p>
+        <h2>选一瓶AD钙奶，打开一条年轻化推广路线</h2>
+      </div>
+
+      <div class="flavor-track" role="list" aria-label="选择口味">
+        <button class="flavor-card selected" type="button" role="listitem" data-flavor="original">
+          <img src="assets/fast/ad-original-new.webp" alt="" loading="lazy" decoding="async">
+          <span>原味记忆</span>
+          <small>童年资产</small>
+        </button>
+        <button class="flavor-card" type="button" role="listitem" data-flavor="strawberry">
+          <img src="assets/fast/ad-strawberry-new.webp" alt="" loading="lazy" decoding="async">
+          <span>草莓酸甜</span>
+          <small>颜值分享</small>
+        </button>
+        <button class="flavor-card" type="button" role="listitem" data-flavor="peach">
+          <img src="assets/fast/ad-peach-new.webp" alt="" loading="lazy" decoding="async">
+          <span>蜜桃可爱</span>
+          <small>萌感社交</small>
+        </button>
+        <button class="flavor-card" type="button" role="listitem" data-flavor="collagen">
+          <img src="assets/fast/ad-collagen.webp" alt="" loading="lazy" decoding="async">
+          <span>胶原蛋白</span>
+          <small>轻养新生代</small>
+        </button>
+        <button class="flavor-card" type="button" role="listitem" data-flavor="probiotic">
+          <img src="assets/fast/ad-probiotic.webp" alt="" loading="lazy" decoding="async">
+          <span>乳酸菌</span>
+          <small>活力场景</small>
+        </button>
+        <button class="flavor-card" type="button" role="listitem" data-flavor="strawberryClassic">
+          <img src="assets/fast/ad-strawberry-classic.webp" alt="" loading="lazy" decoding="async">
+          <span>草莓大瓶</span>
+          <small>分享装</small>
+        </button>
+      </div>
+
+      <div class="mission-strip">
+        <button type="button" data-action="insight" data-insight="flavor">口味矩阵</button>
+        <button type="button" data-action="insight" data-insight="campus">校园社交</button>
+        <button type="button" data-action="insight" data-insight="ip">IP共创</button>
+        <button type="button" data-action="insight" data-insight="youth">年轻触点</button>
+      </div>
+      <p class="select-feedback" id="selectFeedback" aria-live="polite">点一点创意关键词，看看它在推广方案里的作用。</p>
+
+      <button class="primary" type="button" data-action="play-game">进入创意通道</button>
+    </section>
+
+    <section class="screen screen-game" data-screen="game">
+      <canvas id="gameCanvas" class="game-canvas" aria-label="酸甜快乐收集小游戏"></canvas>
+      <div class="countdown-overlay" id="countdownOverlay" aria-live="assertive">
+        <strong id="countdownNumber">3</strong>
+        <p>拖动小瓶，接住 A、D、钙和创意词；避开灰色干扰词。</p>
+      </div>
+      <div class="game-hud">
+        <div>
+          <span>创意值</span>
+          <strong id="scoreText">0</strong>
+        </div>
+        <div>
+          <span>剩余</span>
+          <strong id="timeText">30</strong>
+        </div>
+        <div>
+          <span>连击</span>
+          <strong id="comboText">0</strong>
+        </div>
+      </div>
+      <button class="sound-toggle" id="soundToggle" type="button" data-action="toggle-sound" aria-label="开关背景音乐">♪</button>
+      <div class="hit-feedback" id="hitFeedback" aria-live="polite"></div>
+      <div class="game-tip" id="gameTip">拖动小瓶，接住 A、D、钙、口味、IP、校园等推广创意</div>
+      <button class="ghost pause" type="button" data-action="finish-now">生成创意报告</button>
+    </section>
+
+    <section class="screen screen-result" data-screen="result">
+      <header class="topbar">
+        <span class="brand-chip">创意报告</span>
+        <span class="page-dot">03</span>
+      </header>
+
+      <article class="poster" id="poster">
+        <div class="poster-top">
+          <p class="eyebrow">小梨的30周年推广方案</p>
+          <h2 id="resultTitle">快乐万岁合照主角</h2>
+          <p id="resultLine">小梨赶上了合照，笑容也回来了。</p>
+        </div>
+
+        <div class="poster-body ending-body">
+          <div class="photo-frame" aria-label="小梨毕业合照定格">
+            <span class="photo-label">咔嚓！童心回电</span>
+            <div class="photo-people" aria-hidden="true">
+              <i class="photo-person person-a"></i>
+              <i class="photo-person person-b"></i>
+              <i class="photo-person person-c"></i>
+            </div>
+            <img id="resultBottle" class="photo-bottle" src="assets/fast/ad-original-new.webp" alt="AD钙奶产品图" loading="lazy" decoding="async">
+            <span class="camera-flash" aria-hidden="true"></span>
+          </div>
+
+          <div class="score-medal">
+            <span id="finalScore">0</span>
+            <small>创意值</small>
+          </div>
+        </div>
+
+        <p class="ending-note" id="endingNote">小梨带着AD钙奶冲进合照，酸甜快乐刚刚好。</p>
+        <div class="ending-tags">
+          <button type="button" data-action="insight" data-insight="memory">巩固童年记忆</button>
+          <button type="button" data-action="insight" data-insight="youth">拓展年轻场景</button>
+          <button type="button" data-action="insight" data-insight="ip">持续打造品牌IP</button>
+        </div>
+
+        <div class="poster-footer">
+          <span>陪你酸酸甜甜</span>
+          <strong>懂你可可爱爱</strong>
+        </div>
+      </article>
+
+      <div class="result-actions">
+        <button class="primary" type="button" data-action="restart">再帮小梨一次</button>
+        <button class="secondary" type="button" data-action="poster">接受甜蜜</button>
+      </div>
+      <p class="toast" id="toast" aria-live="polite"></p>
+    </section>
+
+    <section class="screen screen-share" data-screen="share">
+      <header class="topbar">
+        <button class="icon-btn" type="button" data-action="back-result" aria-label="返回快乐报告"></button>
+        <span class="brand-chip">周年海报</span>
+        <span class="page-dot">04</span>
+      </header>
+
+      <article class="share-card">
+        <div class="share-sky">
+          <div class="share-logo">
+            <img src="assets/fast/wahaha-logo-red.webp" alt="娃哈哈logo" loading="lazy" decoding="async">
+          </div>
+          <div class="anniversary-number"><strong>30</strong><span>周年</span></div>
+        </div>
+
+        <div class="share-headline">
+          <h2>不管几岁 快乐万岁</h2>
+          <p>陪你酸酸甜甜 懂你可可爱爱</p>
+        </div>
+
+        <div class="product-fan" aria-label="AD钙奶口味矩阵">
+          <div class="fan-panel fan-one">
+            <span>维A</span>
+            <img src="assets/fast/ad-strawberry-new.webp" alt="草莓味AD钙奶" loading="lazy" decoding="async">
+          </div>
+          <div class="fan-panel fan-two">
+            <span>维D</span>
+            <img src="assets/fast/ad-original-new.webp" alt="原味AD钙奶" loading="lazy" decoding="async">
+          </div>
+          <div class="fan-panel fan-three">
+            <span>维2</span>
+            <img src="assets/fast/ad-strawberry-classic.webp" alt="草莓味AD钙奶" loading="lazy" decoding="async">
+          </div>
+          <div class="fan-panel fan-four">
+            <span>维3</span>
+            <img src="assets/fast/ad-peach-new.webp" alt="蜜桃味AD钙奶" loading="lazy" decoding="async">
+          </div>
+          <div class="fan-panel fan-five">
+            <span>维5</span>
+            <img src="assets/fast/ad-probiotic.webp" alt="乳酸菌AD钙奶" loading="lazy" decoding="async">
+          </div>
+          <div class="fan-panel fan-six">
+            <span>钙</span>
+            <img src="assets/fast/ad-collagen.webp" alt="胶原蛋白AD钙奶" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <div class="graduation-photo photo-image" aria-label="小梨毕业合照场景">
+          <img src="assets/xiaoli-graduation-photo.png" alt="小梨毕业合照C位，身后是同学和校园" loading="lazy" decoding="async">
+          <p>小梨站上毕业合照C位，把AD钙奶变成青春记忆里的快乐暗号。</p>
+        </div>
+
+        <div class="share-bottom">
+          <p class="share-copy" id="shareCopy">小梨把口味矩阵、校园社交和IP共创装进30周年方案。</p>
+          <img class="share-bottle share-main-bottle" id="shareBottle" src="assets/fast/ad-original-new.webp" alt="AD钙奶产品图" loading="lazy" decoding="async">
+          <div class="share-score">
+            <strong id="shareScore">0</strong>
+          </div>
+        </div>
+
+        <div class="share-tags">
+          <button type="button" data-action="insight" data-insight="flavor">口味矩阵出片</button>
+          <button type="button" data-action="insight" data-insight="campus">校园快闪共创</button>
+          <button type="button" data-action="insight" data-insight="share">社媒挑战扩散</button>
+        </div>
+      </article>
+
+      <div class="result-actions">
+        <button class="primary" type="button" data-action="restart">再玩一次</button>
+        <button class="secondary" type="button" data-action="copy">复制甜蜜文案</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
